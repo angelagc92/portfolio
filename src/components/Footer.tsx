@@ -1,12 +1,9 @@
 export default function Footer() {
   return (
     <footer className="footer container">
-      <a className="brand" href="#top">
-        <span className="brand-mark">✳</span>
-        <span>Portfolio<span className="brand-period">.</span></span>
+      <a className="back-to-top" href="#top">
+        Back to top <span aria-hidden="true">↑</span>
       </a>
-      <p>Designed & built with care.</p>
-      <span className="footer-year">© {new Date().getFullYear()}</span>
     </footer>
   );
 }

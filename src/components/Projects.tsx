@@ -1,33 +1,28 @@
+import Image from "next/image";
+
 const projects = [
   {
-    number: "01",
-    type: "WEB APPLICATION · COURSE PROJECT",
-    title: "Event management platform",
+    type: "ACADEMIC PROJECT · IN DEVELOPMENT",
+    title: "Afterdark",
     description:
-      "A platform concept for managing events, user accounts and ticket bookings. Add a short explanation of the features you implemented.",
-    stack: ["PHP", "MySQL", "JavaScript"],
-    link: "#contact",
-    linkLabel: "Ask me about this project",
+      "A book discovery web application developed as a joint project for the Design and Backend subjects, combining interface design with backend functionality.",
+    image: "/projects/afterdark.png",
+    stack: ["PHP", "MySQL", "JavaScript"]
   },
   {
-    number: "02",
-    type: "BACK-END · PRACTICE PROJECT",
-    title: "Content management with PHP",
+    type: "ACADEMIC PROJECT · IN DEVELOPMENT",
+    title: "Commons",
     description:
-      "A small CRUD application focused on database connections, prepared statements and managing content through a simple interface.",
-    stack: ["PHP", "PDO", "MySQL"],
-    link: "#contact",
-    linkLabel: "Ask me about this project",
+      "A community platform for sharing and lending objects locally, encouraging reuse, collaboration and connections between neighbours.",
+    image: "/projects/commons.png",
+    stack: ["To be determined"]
   },
   {
-    number: "03",
-    type: "PERSONAL · PORTFOLIO",
-    title: "Personal portfolio",
-    description:
-      "A space to bring together my work, document what I’m learning and share the projects I’m building.",
-    stack: ["Next.js", "React", "TypeScript"],
-    link: "#top",
-    linkLabel: "You are here",
+    type: "UPCOMING PROJECT",
+    title: "Coming soon",
+    description: "Another project is currently taking shape.",
+    image: "/projects/coming-soon.png",
+    stack: []
   },
 ];
 
@@ -37,41 +32,47 @@ export default function Projects() {
       <div className="section-heading">
         <div>
           <span className="eyebrow">PROJECTS</span>
-          <h2>What I&apos;ve been <span className="text-gradient">working on</span></h2>
+          <h2>
+            What I&apos;ve been <span className="text-gradient">working on</span>
+          </h2>
         </div>
+
         <p className="section-intro">
-          A selection of projects that reflect what I've been learning, building and exploring.
+          A selection of projects that reflect what I&apos;ve been learning,
+          building and exploring.
         </p>
       </div>
 
       <div className="projects-grid">
         {projects.map((project) => (
-          <article className="panel project-card" key={project.number}>
-            <div className={`project-art project-art-${project.number}`}>
-              <span className="project-art-number">{project.number}</span>
-              <div className="project-art-shape" />
-              <span className="project-art-caption">SELECTED PROJECT</span>
+          <article className="panel project-card" key={project.title}>
+            <div className="project-art">
+              <Image
+                src={project.image}
+                alt={`${project.title} project illustration`}
+                fill
+                className="project-image"
+              />
             </div>
+
             <div className="project-content">
-              <span className="eyebrow project-type">{project.type}</span>
+              <span className="eyebrow project-type">
+                {project.type}
+              </span>
+
               <h3>{project.title}</h3>
+
               <p className="muted">{project.description}</p>
+
               <div className="project-stack">
                 {project.stack.map((item) => (
                   <span key={item}>{item}</span>
                 ))}
               </div>
-              <a className="text-link" href={project.link}>
-                {project.linkLabel} <span aria-hidden="true">↗</span>
-              </a>
             </div>
           </article>
         ))}
       </div>
-      <p className="content-note">
-        Project descriptions and links are starter content. Replace them with
-        your final screenshots, repository links and live demos.
-      </p>
     </section>
   );
 }

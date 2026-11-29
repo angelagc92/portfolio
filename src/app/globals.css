@@ -508,6 +508,7 @@ p {
   transition: border-color 180ms ease, transform 180ms ease;
 }
 
+/* Project image area */
 .project-art {
   position: relative;
   display: grid;
@@ -519,60 +520,14 @@ p {
     linear-gradient(135deg, #30283d, #1c1a25 70%);
 }
 
-.project-art-02 {
-  background:
-    radial-gradient(circle at 65% 35%, rgba(125, 151, 166, 0.22), transparent 44%),
-    linear-gradient(135deg, #26313a, #1b1b25 70%);
+
+/* Project images */
+.project-image {
+  object-fit: contain;
+  object-position: center;
 }
 
-.project-art-03 {
-  background:
-    radial-gradient(circle at 40% 55%, rgba(180, 153, 218, 0.2), transparent 44%),
-    linear-gradient(135deg, #393047, #1b1923 70%);
-}
-
-.project-art-number {
-  position: absolute;
-  top: 16px;
-  left: 19px;
-  color: rgba(239, 229, 250, 0.65);
-  font-size: 10px;
-  letter-spacing: 0.12em;
-}
-
-.project-art-shape {
-  width: 105px;
-  height: 105px;
-  border: 1px solid rgba(224, 208, 246, 0.4);
-  border-radius: 28px;
-  background: linear-gradient(145deg, rgba(218, 198, 244, 0.2), rgba(132, 111, 163, 0.04));
-  box-shadow: 0 0 55px rgba(184, 155, 221, 0.16), inset 0 0 30px rgba(221, 204, 243, 0.06);
-  transform: rotate(35deg);
-}
-
-.project-art-02 .project-art-shape {
-  width: 125px;
-  height: 80px;
-  border-radius: 12px;
-  transform: rotate(-12deg);
-}
-
-.project-art-03 .project-art-shape {
-  width: 90px;
-  height: 115px;
-  border-radius: 50% 50% 12px 12px;
-  transform: rotate(8deg);
-}
-
-.project-art-caption {
-  position: absolute;
-  right: 17px;
-  bottom: 15px;
-  color: rgba(225, 214, 239, 0.5);
-  font-size: 8px;
-  letter-spacing: 0.15em;
-}
-
+/* Project content */
 .project-content {
   padding: 23px;
 }
@@ -622,6 +577,17 @@ p {
   color: #fff;
 }
 
+/* Responsive */
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-art {
+    height: 230px;
+  }
+}
+
 .content-note {
   margin-top: 18px;
   color: var(--muted-soft);
@@ -669,17 +635,6 @@ p {
   line-height: 1.8;
 }
 
-.contact-orb {
-  position: absolute;
-  top: -130px;
-  right: 5%;
-  width: 360px;
-  height: 360px;
-  border: 1px solid rgba(202, 180, 231, 0.12);
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(155, 122, 194, 0.13), transparent 68%);
-  box-shadow: 0 0 100px rgba(155, 122, 194, 0.1);
-}
 
 .contact-links {
   position: relative;
@@ -705,18 +660,30 @@ p {
 
 .footer {
   display: flex;
-  min-height: 90px;
-  align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  border-top: 1px solid rgba(210, 196, 235, 0.08);
+  align-items: center;
+  padding-block: 28px;
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
 }
 
-.footer p,
-.footer-year {
-  margin: 0;
-  color: var(--muted-soft);
-  font-size: 10px;
+.footer-name {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--foreground);
+}
+
+.back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 11px;
+  transition: color 180ms ease;
+}
+
+.back-to-top:hover {
+  color: var(--accent-bright);
 }
 
 @media (max-width: 850px) {
@@ -864,6 +831,27 @@ p {
 
   .contact-links a {
     gap: 7px;
+  }
+
+  .contact-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 28px;
+  }
+
+  .contact-email {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted-soft);
+    font-size: 0.9rem;
+    user-select: text;
+  }
+
+  .contact-email:hover {
+    color: var(--muted);
   }
 
   .footer {
@@ -1768,6 +1756,7 @@ p {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .star-shape,
   .star-glow,
   .star-number,
@@ -1784,4 +1773,42 @@ p {
 .constellation-node text {
   pointer-events: none;
   user-select: none;
+}
+
+.project-art-number {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  z-index: 2;
+}
+
+.contact-button-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.contact-button-wrapper .button {
+  cursor: pointer;
+  border: none;
+  font: inherit;
+}
+
+.contact-button-wrapper .button span {
+  margin-left: 12px;
+}
+
+.contact-copy-hint {
+  font-size: 0.75rem;
+  color: var(--muted-soft);
+  padding-left: 4px;
+  padding-top: 2px;
+  opacity: 0.75;
+}
+
+.contact-button-wrapper .button {
+  justify-content: center;
+  gap: 2px;
 }
