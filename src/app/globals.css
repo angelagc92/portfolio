@@ -1370,18 +1370,6 @@ p {
   mix-blend-mode: soft-light;
 }
 
-/* ABOUT TITLE SPARKLE */
-
-.about-title-sparkle {
-  display: inline-block;
-  margin-left: 10px;
-  color: #e58ac5;
-  font-size: 0.9em;
-  vertical-align: baseline;
-  text-shadow: 0 0 16px rgba(229, 138, 197, 0.65);
-}
-
-
 /* DOUBLE EDITORIAL PHOTO FRAME */
 
 .about-photo-wrap {
@@ -1811,4 +1799,19 @@ p {
 .contact-button-wrapper .button {
   justify-content: center;
   gap: 2px;
+}
+
+.about-photo-collage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.about-collage-image {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
 }

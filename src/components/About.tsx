@@ -31,7 +31,6 @@ export default function About() {
 
           <h2>
             Hello! I'm <span className="text-gradient">Angela</span>
-            <span className="about-title-sparkle">✦</span>
           </h2>
 
           <p className="muted about-body">
@@ -65,23 +64,15 @@ export default function About() {
           </p>
         </div>
 
-        <div className="about-photo-wrap">
-          <div className="about-photo">
-            <Image
-              src="/about.jpg"
-              alt="Angela Garcia"
-              fill
-              priority
-              sizes="(max-width: 680px) 100vw, 330px"
-              className="about-photo-image"
-            />
-          </div>
-
-          <span className="about-photo-frame" aria-hidden="true" />
-
-          <span className="about-photo-caption">
-            ANGELA GARCIA · WEB DEVELOPER
-          </span>
+        <div className="about-photo-wrap about-photo-collage">
+          <Image
+            src="/about-collage.png"
+            alt="Angela Garcia"
+            width={820}
+            height={1050}
+            priority
+            className="about-collage-image"
+          />
         </div>
 
         <div className="skills-section">
