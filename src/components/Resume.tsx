@@ -6,7 +6,7 @@ export default function Resume() {
         <div>
           <span className="eyebrow">RESUME</span>
           <h2>
-            Get to know <span className="text-gradient">my background</span>
+            <span className="text-gradient">Get to know my background</span>
             {/*<span className="about-title-sparkle">✦</span>*/}
           </h2>
         </div>

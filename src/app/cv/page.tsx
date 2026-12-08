@@ -26,7 +26,7 @@ export default function CVPage() {
                 <header className="cv-header">
                     <span className="eyebrow">CURRICULUM VITAE</span>
                     <h1>
-                        Angela <span className="text-gradient">Garcia</span>
+                        <span className="text-gradient">Angela Garcia</span>
                     </h1>
                     <p className="muted">Web Developer</p>
                 </header>

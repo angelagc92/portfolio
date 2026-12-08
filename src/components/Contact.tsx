@@ -32,8 +32,7 @@ export default function Contact() {
           <span className="eyebrow">CONTACT</span>
 
           <h2>
-            Let&apos;s make something{" "}
-            <span className="text-gradient">together</span>
+            <span className="text-gradient">Let&apos;s make something together</span>
           </h2>
 
           <p>

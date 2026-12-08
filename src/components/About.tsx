@@ -30,7 +30,7 @@ export default function About() {
           <span className="eyebrow">ABOUT ME</span>
 
           <h2>
-            Hello! I'm <span className="text-gradient">Angela</span>
+            <span className="text-gradient">Hello! I'm  Angela</span>
           </h2>
 
           <p className="muted about-body">

@@ -15,7 +15,7 @@ export default function Navbar() {
         <a className="brand" href="#top" aria-label="Back to top">
           <Image
             className="brand-logo"
-            src="/logo.png"
+            src="/logo-pink.png"
             alt="Portfolio logo"
             width={54}
             height={46}

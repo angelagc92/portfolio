@@ -29,7 +29,7 @@ export default function Certificates() {
         <div>
           <span className="eyebrow">CERTIFICATES</span>
           <h2>
-            Building <span className="text-gradient">knowledge</span>
+            <span className="text-gradient">Building knowledge</span>
           </h2>
         </div>
         <p className="section-intro">

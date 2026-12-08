@@ -33,7 +33,7 @@ export default function Projects() {
         <div>
           <span className="eyebrow">PROJECTS</span>
           <h2>
-            What I&apos;ve been <span className="text-gradient">working on</span>
+            <span className="text-gradient">What I&apos;ve been working on</span>
           </h2>
         </div>
 
