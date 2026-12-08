@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import ValuesConstellation from "@/components/ValuesConstellation";
+import Habits from "@/components/Habits";
 
 export default function UniversePage() {
   return (
@@ -49,8 +50,8 @@ export default function UniversePage() {
           </div>
 
 
-          {/* Seven Habits content */}
-        </section>
+          <Habits />        
+          </section>
 
       </div>
     </main>

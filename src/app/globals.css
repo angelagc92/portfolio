@@ -1826,11 +1826,11 @@ p {
 
 .universe-page {
   min-height: 100vh;
-  padding-block: 100px 120px;
+  padding: 100px 40px 120px;
 }
 
 .universe-container {
-  width: min(1120px, calc(100% - 48px));
+  width: min(960px, 100%);
   margin-inline: auto;
 }
 
@@ -1885,10 +1885,6 @@ p {
   .universe-section+.universe-section {
     margin-top: 80px;
   }
-
-  .universe-section-heading {
-    margin-bottom: 25px;
-  }
 }
 
 .values-section {
@@ -1897,4 +1893,143 @@ p {
   gap: 20px;
   margin-top: 25px;
   padding-top: 35px;
+}
+
+
+/* =========================
+   HABITS — THE ORBIT
+========================= */
+
+.habits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.habit-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  min-width: 0;
+  padding: 32px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      rgb(var(--lavender-rgb) / 0.11),
+      transparent 55%
+    ),
+    rgb(var(--surface-raised-rgb) / 0.42);
+
+  border: 1px solid rgb(var(--lavender-rgb) / 0.13);
+  border-radius: 18px;
+
+  backdrop-filter: blur(12px);
+
+  transition:
+    border-color 0.35s ease,
+    background 0.35s ease,
+    box-shadow 0.35s ease,
+    transform 0.35s ease;
+}
+
+/* Hover */
+
+.habit-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgb(var(--lavender-rgb) / 0.45);
+
+  background:
+    radial-gradient(
+      circle at 15% 0%,
+      rgb(var(--lavender-rgb) / 0.19),
+      transparent 60%
+    ),
+    rgb(var(--surface-raised-rgb) / 0.58);
+
+  box-shadow:
+    0 0 25px rgb(var(--lavender-rgb) / 0.10),
+    0 10px 35px rgb(var(--lavender-rgb) / 0.07);
+}
+
+/* Number */
+
+.habit-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.habit-number {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--color-lavender);
+  opacity: 0.85;
+}
+
+/* Content */
+
+.habit-card-content h3 {
+  max-width: 380px;
+  margin: 0;
+
+  font-size: clamp(19px, 2vw, 23px);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.035em;
+
+  background: linear-gradient(
+    110deg,
+    var(--color-lavender),
+    var(--color-magenta)
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  text-shadow: 0 0 24px rgb(var(--lavender-rgb) / 0.12);
+}
+
+.habit-card-content p {
+  margin: 16px 0 0;
+  color: var(--muted-soft);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Last card */
+
+.habit-card:last-child {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+}
+
+.habit-card:last-child .habit-number {
+  font-size: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 680px) {
+  .habits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .habit-card:last-child {
+    grid-column: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .habit-card {
+    padding: 25px;
+    gap: 25px;
+  }
 }
