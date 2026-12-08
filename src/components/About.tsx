@@ -1,5 +1,4 @@
 import Image from "next/image";
-import ValuesConstellation from "./ValuesConstellation";
 
 const softSkills = [
   "Creative thinking",
@@ -109,7 +108,12 @@ export default function About() {
           </div>
         </div>
 
-        <ValuesConstellation />
+        <div className="resume-cta">
+          <p className="muted">Curious to know more?</p>
+          <a href="/universe" className="resume-cta-link">
+            Explore my universe <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
     </section>
   );

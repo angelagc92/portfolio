@@ -19,11 +19,11 @@ export default function CVPage() {
     return (
         <main className="cv-page">
             <div className="cv-container">
-                <Link href="/" className="cv-back-link">
+                <Link href="/#resume" className="back-link">
                     ← Back to portfolio
                 </Link>
 
-                <header className="cv-header">
+                <header className="section-header">
                     <span className="eyebrow">CURRICULUM VITAE</span>
                     <h1>
                         <span className="text-gradient">Angela Garcia</span>

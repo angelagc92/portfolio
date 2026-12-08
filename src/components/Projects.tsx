@@ -21,7 +21,7 @@ const projects = [
     type: "UPCOMING PROJECT",
     title: "Coming soon",
     description: "Another project is currently taking shape.",
-    image: "/projects/coming-soon.png",
+    image: "/projects/coming-soon-small.png",
     stack: []
   },
 ];

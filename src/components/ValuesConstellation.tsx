@@ -71,10 +71,6 @@ export default function ValuesConstellation() {
 
   return (
     <section className="values-section">
-      <div className="values-heading">
-        <h2>Personal paradigm</h2>
-      </div>
-
       <div className="constellation-wrap">
         <svg
           className="constellation"
@@ -130,9 +126,8 @@ export default function ValuesConstellation() {
             return (
               <g
                 key={value.number}
-                className={`constellation-node ${
-                  isActive ? "active" : ""
-                }`}
+                className={`constellation-node ${isActive ? "active" : ""
+                  }`}
                 role="button"
                 tabIndex={0}
                 aria-label={`${value.name}: show description`}
