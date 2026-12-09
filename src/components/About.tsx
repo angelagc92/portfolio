@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 
 const softSkills = [
@@ -29,7 +30,7 @@ export default function About() {
           <span className="eyebrow">ABOUT ME</span>
 
           <h2>
-            <span className="text-gradient">Hello! I'm  Angela</span>
+            <span className="text-gradient">Hello! I'm Angela</span>
           </h2>
 
           <p className="muted about-body">
@@ -61,6 +62,14 @@ export default function About() {
             development—building digital environments that feel
             structured, functional, and full of character.
           </p>
+
+          <div className="universe-cta">
+            <span>Curious to know more?</span>
+            <a href="/universe">
+              Explore my universe
+              <span aria-hidden="true"> ↗</span>
+            </a>
+          </div>
         </div>
 
         <div className="about-photo-wrap about-photo-collage">
@@ -106,13 +115,6 @@ export default function About() {
               ))}
             </div>
           </div>
-        </div>
-
-        <div className="resume-cta">
-          <p className="muted">Curious to know more?</p>
-          <a href="/universe" className="resume-cta-link">
-            Explore my universe <span aria-hidden="true">↗</span>
-          </a>
         </div>
       </div>
     </section>

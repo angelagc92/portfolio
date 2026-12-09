@@ -748,8 +748,32 @@ p {
   grid-column: 1 / -1;
   grid-template-columns: 1fr 1fr;
   gap: 65px;
-  margin-top: 85px;
+
+  margin-top: 45px;
   padding-top: 35px;
+
+  border-top: none;
+  position: relative;
+}
+
+.skills-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0.6px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(var(--lavender-rgb) / 0.35) 15%,
+    rgb(var(--magenta-rgb) / 0.45) 50%,
+    rgb(var(--lavender-rgb) / 0.35) 85%,
+    transparent
+  );
+
+  box-shadow: 0 0 8px rgb(var(--magenta-rgb) / 0.16);
 }
 
 .skills-group h3 {
@@ -1780,6 +1804,38 @@ p {
 /* =========================
    MY UNIVERSE
 ========================= */
+
+.universe-cta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 24px;
+
+  font-size: 13px;
+  font-weight: 400;
+  color: #C9A9C0;
+}
+
+.universe-cta::before {
+  content: "✧";
+  margin-right: 2px;
+  color: #C477AC;
+  font-size: 17px;
+  text-shadow: 0 0 10px rgb(196 119 172 / 0.4);
+}
+
+.universe-cta a {
+  color: #C477AC;
+  text-decoration: none;
+  text-shadow: 0 0 12px rgb(196 119 172 / 0.2);
+  transition: color 0.25s ease, text-shadow 0.25s ease;
+}
+
+.universe-cta a:hover {
+  color: #D99AC5;
+  text-shadow: 0 0 16px rgb(196 119 172 / 0.4);
+}
 
 .universe-page {
   min-height: 100vh;
