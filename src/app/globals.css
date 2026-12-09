@@ -1350,54 +1350,13 @@ p {
   opacity: 0.5;
 }
 
-/* Responsive adjustments */
-@media (max-width: 680px) {
-
-  .resume-grid,
-  .certificate-grid,
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .resume-panel,
-  .skills-panel {
-    min-height: auto;
-    padding: 23px;
-  }
-}
-
-@media (min-width: 601px) and (max-width: 1200px) {
-  .cv-iframe {
-    height: 850px;
-  }
-}
-
-@media (max-width: 600px) {
-  .cv-page {
-    padding: 65px 18px;
-  }
-
-  .cv-toolbar {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .cv-iframe {
-    height: 750px;
-  }
-
-  .resume-cta {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-}
 
 /* ==========================================================================
    07. CERTIFICATES
    ========================================================================== */
 .certificate-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3,1fr);
   gap: 16px;
 }
 
@@ -2031,5 +1990,48 @@ p {
   .habit-card {
     padding: 25px;
     gap: 25px;
+  }
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 680px) {
+
+  .resume-grid,
+  .certificate-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-panel,
+  .skills-panel {
+    min-height: auto;
+    padding: 23px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1200px) {
+  .cv-iframe {
+    height: 850px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cv-page {
+    padding: 65px 18px;
+  }
+
+  .cv-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .cv-iframe {
+    height: 750px;
+  }
+
+  .resume-cta {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
