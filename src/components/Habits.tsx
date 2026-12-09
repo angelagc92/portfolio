@@ -17,14 +17,12 @@ export default function Habits() {
     <div className="habits-grid">
       {habits.map((habit) => (
         <article className="habit-card" key={habit.number}>
-          <div className="habit-card-top">
+          <div className="habit-card-header">
             <span className="habit-number">{habit.number}</span>
+            <h3>{habit.title}</h3>
           </div>
 
-          <div className="habit-card-content">
-            <h3>{habit.title}</h3>
-            <p>{habit.description}</p>
-          </div>
+          <p>{habit.description}</p>
         </article>
       ))}
     </div>
